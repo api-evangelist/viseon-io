@@ -64,17 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-VISEON provides a semantic intelligence platform that acts as a control plane for enterprise AI. It enables autonomous engines and large language models to access governed, auditable data pathways, ensuring deterministic answers. VISEON offers solutions for enterprises, data assurance, catalog management, MCP gateway, and web resources, helping organizations transform vision into digital reality through innovative AI and data engineering.
+VISEON provides a semantic intelligence platform that acts as a control plane for enterprise AI, offering data assurance, catalog management, and MCP gateway services. The company focuses on delivering governed, auditable AI results, enabling autonomous engines and LLMs to access curated knowledge graphs and semantic data with consistent guardrails. VISEON aims to bridge complex technology and practical business needs, driving growth through innovative AI and data solutions.
 
-**Areas:** AI · Semantic · DataEngineering · Enterprise · Platform
+**Areas:** Company · AI · Semantic Intelligence · Data Assurance · Enterprise
 
 ## VISEON on APIs.io
 
 Everything profiled for VISEON is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/viseon-io/](https://apis.io/providers/viseon-io/)** — or go straight to one of the APIs or properties below.
-
-### APIs (1)
-
-- [VISEON API](https://apis.io/apis/viseon-io/viseon-api/) — VISEON provides a semantic intelligence platform with various solutions; the developer portal at https://viseon.io/ lists product offerings and pricing but…
 
 ### Published properties
 
@@ -98,26 +94,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://viseon.io/)
 - [Pricing](https://viseon.io/pricing/)
-- [Support](https://viseon.io/contact/)
-- [Blog](https://viseon.io/articles/)
 - [Terms of service](https://viseon.io/terms/)
-- [Privacy policy](https://www.differentia.consulting/policy/privacy-policy/)
-- [GitHub](https://github.com/VISEONIO)
 
 ## API Evangelist rating
 
-**Kin Score 19.4** — emerging · rubric 0.27.0 · scored 2026-11-28
+**Kin Score 11.8** — emerging · rubric 0.30.0 · scored 2026-11-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 56.7 |
+| Discoverability | 55.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 5.3 |
-| Developer ergonomics | 7.1 |
-| Access clarity | 60.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 40.0 |
 
-**Agent readiness 3.1** — human-only
+**Agent readiness 5.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -132,7 +124,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -143,8 +135,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 3.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/viseon-io/](https://apis.io/providers/viseon-io/).
 
